@@ -1,0 +1,4 @@
+/static/*    https://pylearn-backend-b4131cb12236.herokuapp.com/:splat   200
+/auth/*    https://pylearn-backend-b4131cb12236.herokuapp.com/:splat   200
+/api/*    https://pylearn-backend-b4131cb12236.herokuapp.com/:splat   200
+/*    /index.html   200

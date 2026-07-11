@@ -1,0 +1,202 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model Role {
+    id           String        @id @default(uuid())
+    name         String
+    users        User[]
+    pendingUsers PendingUser[]
+
+    @@map("roles")
+}
+
+model PendingUser {
+    id        String @id @default(uuid())
+    lastName  String
+    firstName String
+    email     String @unique
+    password  String
+    token     String @unique
+    roleId    String
+    role      Role   @relation(fields: [roleId], references: [id])
+
+    @@map("pending_users")
+}
+
+model User {
+    id              String           @id @default(uuid())
+    lastName        String
+    firstName       String
+    email           String           @unique
+    password        String
+    avatarUri       String?
+    roleId          String
+    role            Role             @relation(fields: [roleId], references: [id])
+    student         Student?
+    administrator   Administrator?
+    changeEmails    ChangeEmail[]
+    changePasswords ChangePassword[]
+
+    @@map("users")
+}
+
+model Student {
+    id                  String               @id @unique @map("user_id")
+    user                User                 @relation(fields: [id], references: [id], onDelete: Cascade)
+    exerciseSubmissions ExerciseSubmission[]
+
+    @@map("students")
+}
+
+model Administrator {
+    id   String @id @unique @map("user_id")
+    user User   @relation(fields: [id], references: [id], onDelete: Cascade)
+
+    courses   Course[]
+    exercises Exercise[]
+
+    @@map("administrators")
+}
+
+model ChangeEmail {
+    id       String @id @default(uuid())
+    userId   String
+    user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+    oldEmail String
+    newEmail String
+
+    @@map("change_emails")
+}
+
+model ChangePassword {
+    id          String @id @default(uuid())
+    userId      String
+    user        User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+    oldPassword String
+    newPassword String
+
+    @@map("change_passwords")
+}
+
+model Difficulty {
+    id        String     @id @default(uuid())
+    name      String
+    exercises Exercise[]
+
+    @@map("difficulties")
+}
+
+model Category {
+    id        String     @id @default(uuid())
+    name      String
+    exercises Exercise[]
+
+    @@map("categories")
+}
+
+model Exercise {
+    id                  String               @id @default(uuid())
+    name                String
+    description         String
+    inputDescription    String
+    outputDescription   String
+    input               String?
+    output              String
+    difficultyId        String
+    difficulty          Difficulty           @relation(fields: [difficultyId], references: [id])
+    categoryId          String
+    category            Category             @relation(fields: [categoryId], references: [id])
+    administratorId     String
+    administrator       Administrator        @relation(fields: [administratorId], references: [id])
+    sectionId           String
+    section             Section              @relation(fields: [sectionId], references: [id])
+    trainingExercise    TrainingExercise?
+    laboratoryExercise  LaboratoryExercise?
+    hints               Hint[]
+    exerciseSubmissions ExerciseSubmission[]
+    tests               Test[]
+
+    @@map("exercises")
+}
+
+model Test {
+    id         String   @id @default(uuid())
+    input      String?
+    output     String
+    exerciseId String
+    exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+    @@map("tests")
+}
+
+model Laboratory {
+    id                  String               @id @default(uuid())
+    name                String
+    laboratoryExercises LaboratoryExercise[]
+
+    @@map("laboratories")
+}
+
+model Section {
+    id       String     @id @default(uuid())
+    name     String
+    Exercise Exercise[]
+
+    @@map("sections")
+}
+
+model Course {
+    id   String @id @default(uuid())
+    name String
+
+    administrator   Administrator @relation(fields: [administratorId], references: [id])
+    administratorId String
+
+    @@map("courses")
+}
+
+model Hint {
+    id         String   @id @default(uuid())
+    text       String
+    exerciseId String
+    exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+    @@map("hints")
+}
+
+model LaboratoryExercise {
+    exerciseId   String     @id @unique
+    exercise     Exercise   @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+    laboratoryId String
+    laboratory   Laboratory @relation(fields: [laboratoryId], references: [id], onDelete: Cascade)
+
+    @@map("laboratory_exercises")
+}
+
+model TrainingExercise {
+    exerciseId String   @id @unique
+    exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+    @@map("training_exercises")
+}
+
+model ExerciseSubmission {
+    id         String   @id @default(uuid())
+    studentId  String
+    student    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+    exerciseId String
+    exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+    isCorrect  Boolean
+    date       DateTime @default(now())
+
+    @@map("exercises_submissions")
+}

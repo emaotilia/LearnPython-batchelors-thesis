@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Curs 1. Introducere in python"
+    },
+    {
+        "name": "Curs 2. Liste si tuple"
+    },
+    {
+        "name": "Curs 3. Dictionare si seturi"
+    },
+    {
+        "name": "Curs 4. Exceptii si module"
+    },
+    {
+        "name": "Curs 5. Module si pachete"
+    },
+    {
+        "name": "Curs 6. Expresii regulate"
+    },
+    {
+        "name": "Curs 7. Time, hashlib, serializare"
+    },
+    {
+        "name": "Curs 8. Retelistica"
+    },
+    {
+        "name": "Curs 9. Clase partea 1"
+    },
+    {
+        "name": "Curs 10. Clase partea 2"
+    },
+    {
+        "name": "Curs 11. Sincronizare"
+    },
+    {
+        "name": "Curs 12. C++ bindings"
+    }
+]

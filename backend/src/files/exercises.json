@@ -1,0 +1,661 @@
+[
+    {
+      "name": "Suma de Numere",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se dau 2 numere naturale. Calculaţi suma celor 2 numere date.",
+      "inputDescription": "Programul citește de la tastatură 2 numere naturale.",
+      "outputDescription": "Programul va afișa pe ecran suma celor două numere.",
+      "hints": [
+        "cele două numere vor fi mai mici decât 1.000.000.000"
+      ],
+      "input": "12 23",
+      "output": "35",
+      "sections": [
+        "Antrenament"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 1",
+      "tests": [
+        {
+          "input": "12 23",
+          "output": "35"
+        },
+        {
+          "input": "1 2",
+          "output": "3"
+        },
+        {
+          "input": "100 200",
+          "output": "300"
+        },
+        {
+          "input": "1000000000 2000000000",
+          "output": "3000000000"
+        }
+      ]
+    },
+    {
+      "name": "Urare de Craciun",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "În preajma Crăciunului toţi suntem sau redevenim copii.",
+      "inputDescription": "Scrie un program care afişează pe ecran o urare pentru cei dragi ţie!",
+      "outputDescription": "Programul nu citește nicio valoare.",
+      "hints": [
+        "orice urare pentru cei dragi vouă va fi considerată corectă!!"
+      ],
+      "output": "Sarbatori fericite!",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 1",
+      "tests": [
+        {
+          "output": "Sarbatori fericite!"
+        }
+      ]
+    },
+    {
+      "name": "Scadere de Numere",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se dau două numere naturale. Calculați diferenţa lor.",
+      "inputDescription": "Programul citește de la tastatură 2 numere naturale.",
+      "outputDescription": "Programul va afișa pe ecran diferenta celor două numere.",
+      "hints": [
+        "cele două numere sunt mai mici decât 2.000.000.000",
+        "se va scădea al doilea număr din primul"
+      ],
+      "input": "5 3",
+      "output": "2",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 1",
+      "tests": [
+        {
+          "input": "5 3",
+          "output": "2"
+        },
+        {
+          "input": "1 2",
+          "output": "-1"
+        },
+        {
+          "input": "100 200",
+          "output": "-100"
+        },
+        {
+          "input": "1000000000 2000000000",
+          "output": "-1000000000"
+        }
+      ]
+    },
+    {
+      "name": "Operatii cu Numere",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se citesc două numere naturale. Afișați suma, diferenţa, produsul şi câtul lor, în această ordine, separate prin câte un spațiu.",
+      "inputDescription": "",
+      "outputDescription": "",
+      "hints": [
+        "cele două numere citite vor fi mai mici decât 500;",
+        "din primul număr se va scădea al doilea;",
+        "primul număr se va împărţi la al doilea; se va afișa câtul împărțirii întregi."
+      ],
+      "input": "15 3",
+      "output": "18 12 45 5",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 2",
+      "tests": [
+        {
+          "input": "15 3",
+          "output": "18 12 45 5"
+        },
+        {
+          "input": "1 2",
+          "output": "3 -1 2 0.5"
+        },
+        {
+          "input": "100 200",
+          "output": "300 -100 20000 0.5"
+        },
+        {
+          "input": "20 4",
+          "output": "24 16 80 5"
+        }
+      ]
+    },
+    {
+      "name": "Ultima Cifra a Sumei",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se dau două numere naturale x și y. Calculați ultima cifră a sumei lor.",
+      "inputDescription": "Programul citește de la tastatură numerele x și y.",
+      "outputDescription": "Programul va afișa pe ecran ultima cifră a sumei x+y.",
+      "hints": [
+        "1 ≤ x,y < 1.000.000"
+      ],
+      "input": "25 78",
+      "output": "3",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 3",
+      "tests": [
+        {
+          "input": "25 78",
+          "output": "3"
+        },
+        {
+          "input": "1 3",
+          "output": "4"
+        },
+        {
+          "input": "102 203",
+          "output": "5"
+        },
+        {
+          "input": "100004 20004",
+          "output": "8"
+        }
+      ]
+    },
+    {
+      "name": "Globuri de Craciun",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Într-un brad sunt a globuri albe, de două ori mai multe globuri roșii, iar globuri verzi cu 3 mai puține ca numărul de globuri roșii. Câte globuri sunt în total?",
+      "inputDescription": "Programul citește de la tastatură numărul natural a.",
+      "outputDescription": "Programul va afișa pe ecran numărul total de globuri.",
+      "hints": [
+        "2 ≤ a ≤ 1000"
+      ],
+      "input": "7",
+      "output": "32",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 4",
+      "tests": [
+        {
+          "input": "7",
+          "output": "32"
+        },
+        {
+          "input": "3",
+          "output": "12"
+        },
+        {
+          "input": "100",
+          "output": "497"
+        }
+      ]
+    },
+    {
+      "name": "Copii",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Mediu",
+      "description": "Într-o clasă sunt F fete și B băieți. Fiecare fată citește 3 pagini pe zi și fiecare băiat citește 2 pagini pe zi. Câte pagini vor citi copiii în n zile?",
+      "inputDescription": "Programul citește de la tastatură numerele naturale F B n.",
+      "outputDescription": "Programul va afișa pe ecran numărul total de pagini citite.",
+      "hints": [
+        "1 ≤ F , B , n ≤ 1000"
+      ],
+      "input": "7 5 3",
+      "output": "93",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 4",
+      "tests": [
+        {
+          "input": "7 5 3",
+          "output": "93"
+        },
+        {
+          "input": "3 2 1",
+          "output": "13"
+        },
+        {
+          "input": "100 200 2",
+          "output": "1400"
+        }
+      ]
+    },
+    {
+      "name": "Alei in Parc",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Foarte dificil",
+      "description": "Într-un parc sunt n alei. Pe fiecare alee sunt n arbori. Fiecare arbore are n crengi. Pe fiecare creanga sunt n cuiburi. În fiecare cuib sunt n păsări. Câte păsări sunt în parc?",
+      "inputDescription": "Programul citește de la tastatură numărul natural n.",
+      "outputDescription": "Programul va afișa pe ecran numărul de păsări din parc.",
+      "hints": [
+        "1 ≤ n ≤ 50"
+      ],
+      "input": "3",
+      "output": "243",
+      "sections": [
+        "Laboratoare",
+        "Antrenament"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 5",
+      "tests": [
+        {
+          "input": "3",
+          "output": "243"
+        },
+        {
+          "input": "2",
+          "output": "32"
+        }
+      ]
+    },
+    {
+      "name": "Minute si secunde",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Cate secunde incap in numarul de minute date?",
+      "inputDescription": "Programul citește de la tastatură un numar natural de minute.",
+      "outputDescription": "Programul va afișa pe ecran cate secunde sunt in acele minute.",
+      "hints": [
+        "numarul va fi mai mic decât 1.000.000.000"
+      ],
+      "input": "2",
+      "output": "120",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 2",
+      "tests": [
+        {
+          "input": "10",
+          "output": "600"
+        },
+        {
+          "input": "5",
+          "output": "300"
+        },
+        {
+          "input": "200",
+          "output": "12000"
+        },
+        {
+          "input": "364",
+          "output": "33840"
+        }
+      ]
+    },
+    {
+      "name": "Aria unui triunghi",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se dau lungimea bazei unui triunghi si inaltimea crespunzatoare. Aflati aria triunghiului.",
+      "inputDescription": "Programul citește de la tastatură 2 numere naturale.",
+      "outputDescription": "Programul va afișa pe ecran aria triunghiului.",
+      "hints": [
+        "cele două numere vor fi mai mici decât 1.000.000.000"
+      ],
+      "input": "5 2",
+      "output": "5",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 2",
+      "tests": [
+        {
+          "input": "10 4",
+          "output": "20"
+        },
+        {
+          "input": "7 4",
+          "output": "14"
+        },
+        {
+          "input": "200 100",
+          "output": "10000"
+        },
+        {
+          "input": "20000 500",
+          "output": "5000000"
+        }
+      ]
+    },
+    {
+      "name": "Sortare de Lista",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se citesc 2 numere. Vrificati daca au aceeasi paritate",
+      "inputDescription": "Programul citește de la tastatură doua numere naturale. ",
+      "outputDescription": "Programul va afișa pe ecran 'True' daca numerele au asceeasi paritate si 'False' daca nu au aceeasi paritate.",
+      "hints": [
+        "cele doua numere sunt mai mici decat 1.000.000.000"
+      ],
+      "input": "3 5",
+      "output": "True",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 3",
+      "tests": [
+        {
+          "input": "4 6",
+          "output": "True"
+        },
+        {
+          "input": "23234 456456",
+          "output": "True"
+        },
+        {
+          "input": "2631682 73617239",
+          "output": "False"
+        },
+        {
+          "input": "5237125 2613134",
+          "output": "False"
+        }
+      ]
+    },
+    {
+      "name": "Numere in Baza 2",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Usor",
+      "description": "Se citeste un numar de la tastatura. Afisati scrierea lui in baza 2",
+      "inputDescription": "Programul citește de la tastatură un numar natural",
+      "outputDescription": "Programul va afișa pe ecran numarul scris in baza 2.",
+      "hints": [
+        "numarul este mai mic decat 1.000.000"
+      ],
+      "input": "123",
+      "output": "1111011",
+      "sections": [
+        "Antrenament"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 5",
+      "tests": [
+        {
+          "input": "1233",
+          "output": "10011010001"
+        },
+        {
+          "input": "76",
+          "output": "1001100"
+        },
+        {
+          "input": "100",
+          "output": "1100100"
+        },
+        {
+          "input": "2",
+          "output": "10"
+        }
+      ]
+    },
+    {
+      "name": "Numere in Baza 2",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Mediu",
+      "description": "Se citeste un numar de la tastatura. sa se afle daca numarul scris e in baza 2",
+      "inputDescription": "Programul citește de la tastatură un numar natural",
+      "outputDescription": "Programul va afișa pe ecran daca numarul scris e in baza 2.",
+      "hints": [
+        "numarul este mai mic decat 1.000.000"
+      ],
+      "input": "1111011",
+      "output": "true",
+      "sections": [
+        "Antrenament"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 5",
+      "tests": [
+        {
+          "input": "1233",
+          "output": "false"
+        },
+        {
+          "input": "76",
+          "output": "false"
+        },
+        {
+          "input": "100",
+          "output": "false"
+        },
+        {
+          "input": "10",
+          "output": "true"
+        }
+      ]
+    },
+    {
+      "name": "Lungime Numere",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Mediu",
+      "description": "Se citeste un numar de la tastatura. Sa se afle care e lungimea numarului",
+      "inputDescription": "Programul citește de la tastatură un numar natural",
+      "outputDescription": "Programul va afișa pe ecran cate cifre are.",
+      "hints": [
+        "numarul este mai mic decat 1.000.000"
+      ],
+      "input": "123456",
+      "output": "6",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 5",
+      "tests": [
+        {
+          "input": "1233",
+          "output": "4"
+        },
+        {
+          "input": "76",
+          "output": "2"
+        },
+        {
+          "input": "100",
+          "output": "3"
+        },
+        {
+          "input": "1",
+          "output": "1"
+        }
+      ]
+    },
+    {
+        "name": "Sirul lui Fibonacci",
+        "category": "Elemente de baza ale limbajului",
+        "difficulty": "Mediu",
+        "description": "Se citeste de la tastatura un numar n. Sa se afiseze sirul lui Fibonacii de lungime n.",
+        "inputDescription": "Programul citește de la tastatură un numar natural",
+        "outputDescription": "Programul va afișa pe ecran sirul lui Fibonacii de lungimea numarului natural.",
+        "hints": [
+          "Sirul lui Fibonacci se obtine prin adunarea ultimelor 2 numere, suma lor devennd urmatorul numar. primele numere din sir sunt 0 1. Numarul citit este mai mic decat 1.000.000"
+        ],
+        "input": "5",
+        "output": "0 1 1 2 3",
+        "sections": [
+          "Laboratoare",
+          "Antrenament"
+        ],
+        "addedBy": "emaotilia@gmail.com",
+        "laboratory": "Laborator 1",
+        "tests": [
+          {
+            "input": "10",
+            "output": "0 1 1 2 3 5 8 13 21 34"
+          },
+          {
+            "input": "8",
+            "output": "0 1 1 2 3 5 8 13"
+          },
+          {
+            "input": "15",
+            "output": "0 1 1 2 3 5 8 13 21 34 55 89 144 233 377"
+          },
+          {
+            "input": "1",
+            "output": "0"
+          }
+        ]
+      },
+    {
+      "name": "Sume de Numere Pare si Impare",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Mediu",
+      "description": "Se citeste o lista de numere de la tastatura. Sa se calculaze suma numerelor pare si impare.",
+      "inputDescription": "Programul citește de la tastatura o lista de numare naturale.",
+      "outputDescription": "Programul va afișa pe ecran intai suma numerelor pare, apoi suma numerelor impare.",
+      "hints": [
+        "Numerele sunt mai mici decat 1.000.000, si 0 se considera numar par."
+      ],
+      "input": "1 2 3 4 5 6 7 8 9",
+      "output": "20 25",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 5",
+      "tests": [
+        {
+          "input": "12 4 87 0 98 3 76767 23232 89 10",
+          "output": "23356 76946"
+        },
+        {
+          "input": "1 3 5",
+          "output": "0 9"
+        },
+        {
+          "input": "2 2 2 2",
+          "output": "8 0"
+        },
+        {
+          "input": "10",
+          "output": "10"
+        }
+      ]
+    },
+    {
+      "name": "Numar mai mare decat A si divizibil cu B",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Mediu",
+      "description": "Se citesc 2 numere A si B de la tastatura. Sa se calculaze urmatorul numar mai mare decat A si B si divizibil cu B.",
+      "inputDescription": "Programul citește de la tastatura 2 numare naturale.",
+      "outputDescription": "Programul va afișa pe ecran urmatorul numar mai mare decat A si B si divizibil cu B.",
+      "hints": [
+        "Numerele sunt mai mici decat 1.000.000, si A e mereu mai mare decat B."
+      ],
+      "input": "8 3",
+      "output": "9",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 6",
+      "tests": [
+        {
+          "input": "11 4",
+          "output": "12"
+        },
+        {
+          "input": "51 2",
+          "output": "52"
+        },
+        {
+          "input": "22 3",
+          "output": "24"
+        },
+        {
+          "input": "10 7",
+          "output": "14"
+        }
+      ]
+    },
+    {
+      "name": "Din HEX in Binar",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Dificil",
+      "description": "Se citeste un numar HEX de la tastatura. Sa se afiseze echivalentul sau binar.",
+      "inputDescription": "Programul citește de la tastatura un numar HEX.",
+      "outputDescription": "Programul va afișa pe ecran echivalentul sau binar.",
+      "hints": [
+        "Un numar e HEX daca are cifre de la 1 la 9 si litere de la A la F."
+      ],
+      "input": "2131dc",
+      "output": "001000010011000111011100",
+      "sections": [
+        "Laboratoare"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 6",
+      "tests": [
+        {
+          "input": "2dc",
+          "output": "001011011100"
+        },
+        {
+          "input": "123efa",
+          "output": "000100100011111011111010"
+        },
+        {
+          "input": "999999f",
+          "output": "1001100110011001100110011111"
+        },
+        {
+          "input": "0f",
+          "output": "00001111"
+        }
+      ]
+    },
+    {
+      "name": "HEX sau DEC",
+      "category": "Elemente de baza ale limbajului",
+      "difficulty": "Dificil",
+      "description": "Se citeste un numar HEX sau decimal de la tastatura. Sa se afle daca e HEX sau decimal.",
+      "inputDescription": "Programul citește de la tastatura un numar HEX sau decimal.",
+      "outputDescription": "Programul va afișa 'HEX' daca numarul e hexadecimal si 'DEC' daca numarul e decimal.",
+      "hints": [
+        "Un numar e HEX daca are cifre de la 1 la 9 si litere de la A la F."
+      ],
+      "input": "2131dc",
+      "output": "HEX",
+      "sections": [
+        "Antrenament"
+      ],
+      "addedBy": "emaotilia@gmail.com",
+      "laboratory": "Laborator 7",
+      "tests": [
+        {
+          "input": "2",
+          "output": "DEC"
+        },
+        {
+          "input": "123efa",
+          "output": "HEX"
+        },
+        {
+          "input": "999999f",
+          "output": "HEX"
+        },
+        {
+          "input": "0",
+          "output": "DEC"
+        }
+      ]
+    }
+  ]
